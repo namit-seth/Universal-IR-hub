@@ -11,10 +11,10 @@
 const char* ssid = "Airtel_263A";
 const char* password = "Home@263";
 
-#define APP_KEY           "ac43cc5a-bb02-47fa-b7d2-5a04b5167a34"
-#define APP_SECRET        "a70adb7a-4d1e-4c76-b6e5-655706c081e2-fe361ab5-3713-483a-b249-13cb6494c5ed"
-#define LIGHT_ID          "69dcef20a221de787933bc05"   // Smart Light Bulb ID
-#define AC_ID             "69e9c26ea221de78793b84d6"     // Thermostat ID
+#define APP_KEY           ""
+#define APP_SECRET        ""
+#define LIGHT_ID          ""   // Smart Light Bulb ID
+#define AC_ID             ""     // Thermostat ID
 #define BAUD_RATE         115200
 
 // --- IR Setup ---
